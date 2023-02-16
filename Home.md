@@ -38,36 +38,36 @@ Omdat box shadows veel lijkt op drop shadows was ik perongeluk verder gegaan met
     `position: absolute;`
     `top: -2px;`
     `left: -2px;`
-    /* background: 
-                linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%),
-                linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),
-                linear-gradient(127deg, rgba(0,255,0,.8), rgba(0,255,0,0) 70.71%),
-                linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%),    
-                linear-gradient(217deg, hsl(325, 100%, 49%), rgba(255,0,0,0) 70.71%),
-                linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%),
-                linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),
-                linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%),    
-                linear-gradient(217deg, hsl(325, 100%, 49%), rgba(255,0,0,0) 70.71%),
-                linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%); */
-    /* background: linear-gradient(45deg,hsl(325, 100%, 49%),hsl(240, 100%, 50%),hsl(120, 100%, 50%),hsl(60, 100%, 50%),hsl(0, 100%, 50%)); */
-    background: linear-gradient(45deg,#fb0094,#0000ff,#00ff00,#ffff00,#ff0000,#fb0094,#0000ff,#00ff00,#ffff00,#ff0000);
-    background-size: 400%;
-    width: calc(100% + 4px);
-    height: calc(100% + 4px);
-    z-index: -1;
-    animation: animate 20s linear infinite;
-}
-@keyframes animate {
-    0% {
-        background-position: 0 0;
-    }
-    40% {
-        background-position: 300% 0;
-    }
-    0% {
-        background-position: 0 0;
-    }
-}`
+    `/* background: `
+                `linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%),`
+                `linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),`
+                `linear-gradient(127deg, rgba(0,255,0,.8), rgba(0,255,0,0) 70.71%),`
+                `linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%),    `
+                `linear-gradient(217deg, hsl(325, 100%, 49%), rgba(255,0,0,0) 70.71%),`
+                `linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%),`
+                `linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),`
+                `linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%),    `
+                `linear-gradient(217deg, hsl(325, 100%, 49%), rgba(255,0,0,0) 70.71%),`
+                `linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%); */`
+    `/* background: linear-gradient(45deg,hsl(325, 100%, 49%),hsl(240, 100%, 50%),hsl(120, 100%, 50%),hsl(60, 100%, 50%),hsl(0, 100%, 50%)); */`
+    `background: linear-gradient(45deg,#fb0094,#0000ff,#00ff00,#ffff00,#ff0000,#fb0094,#0000ff,#00ff00,#ffff00,#ff0000);`
+    `background-size: 400%;`
+    `width: calc(100% + 4px);`
+    `height: calc(100% + 4px);`
+    `z-index: -1;`
+    `animation: animate 20s linear infinite;`
+`}`
+`@keyframes animate {`
+    `0% {`
+        `background-position: 0 0;`
+    `}`
+    `40% {`
+        `background-position: 300% 0;`
+    `}`
+    `0% {`
+        `background-position: 0 0;`
+    `}`
+`}``
 
 
 
