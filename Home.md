@@ -101,3 +101,34 @@ Deep work
 - animation
 - chainen
 
+filter: drop-shadow(2px 3px 10px grey)
+dan gaat de dropshadow om de png heen en niet de box
+
+je kan position absolute gebruiken om je vuurwerk overal op het scherm te plaatsen.
+
+videos bekeken:
+https://www.youtube.com/watch?v=jEuvbVVkcT0
+https://www.youtube.com/watch?v=TZRSXNc0T1k
+https://www.youtube.com/watch?v=Yon4l3MUBGY
+
+Vraag:
+kan ik een box-shadow animeren?
+https://www.sitepoint.com/css-box-shadow-animation-performance/#:~:text=In%20CSS%2C%20the%20box%2Dshadow,lagging%20when%20rendering%20the%20page.
+
+syntax van box-shadow:
+box-shadow: <x-offset> <y-offset> <spread> <blur> <color>;
+
+om het leren van before en after heb ik deze video gekeken:
+Before and After pseudo elements explained - part one: how they work
+https://www.youtube.com/watch?v=zGiirUiWslI
+
+zet geen psuedo elementen op afbeeldingen (werkt niet)
+
+Het lukte me niet om de drop-shadow te animeren na 90 minuten te proberen.
+Daarom vroeg ik hulp aan Vasilis. Hij vertelde mij om veel simpeler te beginnen.
+- Begin met een mislukte vuurpijl
+- Wat doet de vuurpijl dan?
+- volgende stap
+- etc.
+
+Mijn doel nu is om een vuurpijl die niet explodeert naar boven te laten gaan.
