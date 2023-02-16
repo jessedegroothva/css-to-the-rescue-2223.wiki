@@ -209,10 +209,6 @@ Het lukte me niet om de drop-shadow te animeren na 90 minuten te proberen. Zo za
     /* background: linear-gradient(45deg,hsl(325, 100%, 49%),hsl(240, 100%, 50%),hsl(120, 100%, 50%),hsl(60, 100%, 50%),hsl(0, 100%, 50%)); */
     /* box-shadow: 4.0px 8.0px 8.0px hsl(240, 100%, 50%),
                 4.0px 8.0px 8.0px rgba(255,0,0,.8),
-    
-    
-    
-    
     ; */
     background: linear-gradient(45deg,#fb0094,#0000ff,#00ff00,#ffff00,#ff0000,#fb0094,#0000ff,#00ff00,#ffff00,#ff0000);
     background-size: 400%;
