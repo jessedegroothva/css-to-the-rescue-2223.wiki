@@ -236,3 +236,48 @@ Daarom vroeg ik hulp aan Vasilis. Hij vertelde mij om veel simpeler te beginnen.
 - etc.
 
 Mijn doel nu is om een vuurpijl die niet explodeert naar boven te laten gaan.
+
+float kan je tekst om een afbeelding te laten gaan. thats it
+
+multicolumn layout
+maakt een layout net als een krant
+
+columm: 15em; column mag maximaal 15em breed zijn en is super simpel om te implementeren.
+voor tekst is het minder goed.
+
+Speedcursus - layout van Vasilis:
+
+**Flexbox** - zet dingen naast elkaar of onder elkaar (bedoeld als een lijn)
+ziet er wel chaotisch uit
+
+**Grid** - om dingen in een net grid te zetten.
+defenieer een colom
+grid-template-columns: 1fr 1fr 1fr 1fr (fr=fractie)
+repeat(4, 1fr) = hetzelfde
+repeat(auto-fill, minmax(10em, 1fr)
+
+rijen kan je ook maken
+
+animatie kan je met flexbox maken + animatie
+
+optie om thuis te doen:
+maak een kaart met een grid - oefening
+
+
+**Font**
+font-size: 2em
+font-size: 20vw
+font-size: clamp(1em, 10vw, 5em); // minimale grootte en maximale grootte
+
+**position**
+fixed
+sticky = ander soort fixed.
+wordt uit de flow gehaald
+zodra de parent wordt weggescrolled, gaat de sticky weg.
+paatjes kunnen mee met tekst
+kan ook bottom sticky zijn
+
+
+**writing-mode**: vertical-lr / sideways-lr
+
+**zin breedte **tussen 20-40em
