@@ -31,7 +31,7 @@ Omdat box shadows veel lijkt op drop shadows was ik perongeluk verder gegaan met
     width: 400px;
     height: 250px;
     background: linear-gradient(0deg,#000,#262626); /* voor het eerst gebruikt*/
-}
+}'
 
 .shadow::before{
     content: '';
