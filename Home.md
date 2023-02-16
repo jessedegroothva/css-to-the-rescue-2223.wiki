@@ -90,3 +90,6 @@ Kan je aanpassen
 **je kan op de html, body en head een id geven**
 
 **kan met pijltjes in de focus state gaan**
+
+Resultaat(ik ben van plan om dit ook te gebruiken in mijn vuurwerkshow)
+![image](https://user-images.githubusercontent.com/90199203/219308029-e2cc8289-3c26-4673-86b6-dd76520ca1d5.png)
