@@ -20,24 +20,24 @@ Vervolgens wist ik niet precies waar ik moest beginnen met mijn vuurwerk project
 
 Omdat box shadows veel lijkt op drop shadows was ik perongeluk verder gegaan met drop shadows. Daar heb ik gespeeld met verschillende soorten kleuren in een linear-gradient(die ik nog nooit heb gebruikt).
 
-`body{
-    padding: 0;
-    margin: 0;
-    background: #000;
-}
-.shadow{
-    position: relative;
-    margin: 200px auto 0;
-    width: 400px;
-    height: 250px;
-    background: linear-gradient(0deg,#000,#262626); /* voor het eerst gebruikt*/
-}'
+`body{`
+    `padding: 0;`
+    `margin: 0;`
+    `background: #000;`
+`}`
+`.shadow{`
+    `position: relative;`
+    `margin: 200px auto 0;`
+    `width: 400px;`
+    `height: 250px;`
+    `background: linear-gradient(0deg,#000,#262626); /* voor het eerst gebruikt*/`
+`}`
 
-.shadow::before{
-    content: '';
-    position: absolute;
-    top: -2px;
-    left: -2px;
+`.shadow::before{`
+    `content: '';`
+    `position: absolute;`
+    `top: -2px;`
+    `left: -2px;`
     /* background: 
                 linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%),
                 linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),
