@@ -124,7 +124,115 @@ https://www.youtube.com/watch?v=zGiirUiWslI
 
 zet geen psuedo elementen op afbeeldingen (werkt niet)
 
-Het lukte me niet om de drop-shadow te animeren na 90 minuten te proberen.
+Het lukte me niet om de drop-shadow te animeren na 90 minuten te proberen. Zo zag mijn code eruit:
+`body{
+    padding: 0;
+    margin: 0;
+    background: #fff;
+}
+.shadow{
+    position: relative;
+    margin: 200px auto 0;
+    width: 400px;
+    height: 250px;
+    background: linear-gradient(0deg,#000,#262626); /* voor het eerst gebruikt*/
+}
+
+.shadow::before{
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    /* background: 
+                linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%),
+                linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),
+                linear-gradient(127deg, rgba(0,255,0,.8), rgba(0,255,0,0) 70.71%),
+                linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%),    
+                linear-gradient(217deg, hsl(325, 100%, 49%), rgba(255,0,0,0) 70.71%),
+                linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%),
+                linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),
+                linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%),    
+                linear-gradient(217deg, hsl(325, 100%, 49%), rgba(255,0,0,0) 70.71%),
+                linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%); */
+    /* background: linear-gradient(45deg,hsl(325, 100%, 49%),hsl(240, 100%, 50%),hsl(120, 100%, 50%),hsl(60, 100%, 50%),hsl(0, 100%, 50%)); */
+    background: linear-gradient(45deg,#fb0094,#0000ff,#00ff00,#ffff00,#ff0000,#fb0094,#0000ff,#00ff00,#ffff00,#ff0000);
+    background-size: 400%;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    z-index: -1;
+    animation: animate 20s linear infinite;
+}
+@keyframes animate {
+    0% {
+        background-position: 0 0;
+    }
+    40% {
+        background-position: 300% 0;
+    }
+    0% {
+        background-position: 0 0;
+    }
+}
+
+/* #boxshadow{
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    box-shadow: 4px 8px 8px hsl(0deg 0% 0% / 0.38);
+} */
+
+  #blueDIV {
+    position: relative;
+    margin: 200px auto 0;
+    width: 400px;
+    height: 250px;
+    background: linear-gradient(0deg,#000,#262626); /* voor het eerst gebruikt*/
+    /* box-shadow: 4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38); */
+  }
+
+  #blueDIV::before{
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    /* background: 
+                linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%),
+                linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),
+                linear-gradient(127deg, rgba(0,255,0,.8), rgba(0,255,0,0) 70.71%),
+                linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%),    
+                linear-gradient(217deg, hsl(325, 100%, 49%), rgba(255,0,0,0) 70.71%),
+                linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%),
+                linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),
+                linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%),    
+                linear-gradient(217deg, hsl(325, 100%, 49%), rgba(255,0,0,0) 70.71%),
+                linear-gradient(127deg, hsl(240, 100%, 50%), rgba(0,255,0,0) 70.71%); */
+    /* background: linear-gradient(45deg,hsl(325, 100%, 49%),hsl(240, 100%, 50%),hsl(120, 100%, 50%),hsl(60, 100%, 50%),hsl(0, 100%, 50%)); */
+    /* box-shadow: 4.0px 8.0px 8.0px hsl(240, 100%, 50%),
+                4.0px 8.0px 8.0px rgba(255,0,0,.8),
+    
+    
+    
+    
+    ; */
+    background: linear-gradient(45deg,#fb0094,#0000ff,#00ff00,#ffff00,#ff0000,#fb0094,#0000ff,#00ff00,#ffff00,#ff0000);
+    background-size: 400%;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    z-index: -1;
+    animation: animate 20s linear infinite;
+}
+@keyframes animate {
+    0% {
+        background-position: 0 0;
+    }
+    40% {
+        background-position: 300% 0;
+    }
+    0% {
+        background-position: 0 0;
+    }
+}`
+
 Daarom vroeg ik hulp aan Vasilis. Hij vertelde mij om veel simpeler te beginnen.
 - Begin met een mislukte vuurpijl
 - Wat doet de vuurpijl dan?
