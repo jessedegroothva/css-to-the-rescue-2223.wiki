@@ -411,7 +411,33 @@ overflow maken in css
 snap, drag, reflectie
 voorbeeld: bram.us
 
+***
+Mijn code:
+css:
+`div:nth-child(1) > div`
+`{`
+    `width: 2px;`
+    `height: 50px;`
+    `background-color: red;`
+    `position: absolute;`
+    `bottom: 0;`
+    `left: 50vw;`
+    `animation: vuurpijl 1s ease-in-out infinite;`
+    `box-shadow: 0px 9px 0.4em red;`
+`}`
 
+
+`/* net als in premiere pro */`
+`@keyframes vuurpijl {`
+    `0% {`
+        `transform: translate(0,0%);`
+    `}`
+    `100% {`
+        `transform: translate(0,-50vh);`
+    `}`
+`}`
+
+![image](https://user-images.githubusercontent.com/90199203/219598862-b5eb2f5c-7328-4d25-92cf-eec1bbe569f2.png)
 
 
 
