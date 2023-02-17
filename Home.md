@@ -284,8 +284,136 @@ kan ook bottom sticky zijn
 
 -----------------------------------------------------
 
-Moving features from js to css & html
+**Moving features from js to css & html**
 20 jaar ervaring
 Plypane gratis voor een jaar uitproberen
 
-Kies de minst krachtige taal voor snellere laad tijd = meer sales
+_Kies de minst krachtige taal voor snellere laad tijd = meer sales_
+
+***
+
+`<label> <input type=checkbox>tekst</></>`
+
+***
+
+Bij img kan je geen pseudo elementen toevoegen
+
+***
+
+Appearance: none -> kan je een form stylen
+
+***
+
+`:checked (pseudo element) kan je een groene achtergrond toevoegen voor validatie`
+
+`:focus-visible alleen nodig als je geen muis gebruikt`
+
+`:focus (moet je uitschakelen)`
+
+`outline: none;`
+
+`outline-color: transparant`
+
+***
+
+**Datalist**
+`<input list= framework/>`
+`<datalist id-framework`
+`<option>optie1</>`
+`<option>optie2</></></>`
+
+Dit kan je gebruiken als zoekbalk of suggesties binnen een bekend gebied
+***
+
+<input type=color>
+input{ color-scheme: dark light;}
+
+selecteert hij allen kleuren voor dark/light modes
+
+***
+
+Complex page transition
+html { scroll-behavior: smooth; }
+@media { perfered-reduced-motion: no-preference }
+
+Als mensen last hebben van hun evenwicht kan je deze code inschakelen
+
+***
+
+`#my-target { scroll-margin-top 100px } (Stopt 100px voor de heading)`
+
+`#my-target { outline: 10px solid red;`
+`transition: 1s ease-in-out outline;`
+
+Als je dus naar iets terug scrolled met een button zie je in 1x waar je bent
+
+***
+
+`div { position: reletive } `
+`div > sticky { position: sticky; top: 50% }`
+Als child 50% van het scherm is, blijft hij sticky. Adres boek is een voorbeeld: De letter blijft staan, de namen scroll je zo voorbij
+
+**Carousel - scroll - snaping**
+`.scroller { scroll-snap-type: x mandatory (x = x as; altijd eindigen op element)`
+`scrol-snap-align: start, center, end;`
+
+***
+
+Lazy loading
+`<img> src loading = lazy alt />` Niet in het begin als je scrolled wordt hij dus pas geladen > laadsnelheid gaat dus omhoog
+moet het downloaden mag niet in de browser openen:
+`<a href = .pdf download />`
+
+***
+
+**Accordions & modals**
+`<details><summary><p>` wil je het al open hebben? `<details open>`
+
+Wil je ze aanpassen in css?
+summary:marker { font-size: ; content='' }
+open summary:marker { bla }
+
+***
+
+**Popup via css**
+
+`<dialog><form method=dialog> <h1> <button>` javascript code: `<bttn onclick=$$(dialog).showModal()>``show dialog` `</button>`
+top layer = hoogste z-index
+`dialog: backdrop { styling } (= popup die je kunt stijlen)`
+
+***
+
+**Select menu**
+
+ieder onderdeel is stijlbaar `:part(button) :part(listbox)` options
+
+***
+
+**Container query**
+
+`card img {`
+`type: inline-size; flex: 00 50cqw (container query width)`
+
+
+`@container (min-width: 400px) { .card { flex-direction:row; }}`
+Voor meer informatie kijk op 12daysofweb.dev
+
+:has parent stylen van een element
+`<fieldset><label><input type: text>`
+`form # alernate { display name; form:has (#other:checked) # { display block } `
+
+meer weten: polypane
+
+***
+
+**Scrolling Animation**
+overflow maken in css
+snap, drag, reflectie
+voorbeeld: bram.us
+
+
+
+
+
+
+
