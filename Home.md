@@ -281,3 +281,11 @@ kan ook bottom sticky zijn
 **writing-mode**: vertical-lr / sideways-lr
 
 **zin breedte **tussen 20-40em
+
+-----------------------------------------------------
+
+Moving features from js to css & html
+20 jaar ervaring
+Plypane gratis voor een jaar uitproberen
+
+Kies de minst krachtige taal voor snellere laad tijd = meer sales
